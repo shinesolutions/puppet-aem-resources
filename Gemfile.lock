@@ -37,7 +37,7 @@ GEM
       async (>= 2.0)
     base64 (0.3.0)
     bcrypt_pbkdf (1.1.2)
-    beaker (7.8.4)
+    beaker (7.9.0)
       base64 (>= 0.2.0, < 1)
       bcrypt_pbkdf (>= 1.0, < 2.0)
       beaker-hostgenerator (~> 3.0)
@@ -73,7 +73,7 @@ GEM
       specinfra (~> 2)
     beaker-vagrant (2.1.0)
       beaker (>= 4, < 8)
-    beaker_puppet_helpers (3.3.1)
+    beaker_puppet_helpers (3.4.0)
       beaker (>= 5.8.1, < 8)
       nokogiri (~> 1.18, >= 1.18.10)
       open-uri (< 0.6)
@@ -99,7 +99,7 @@ GEM
     ethon (0.19.1)
       ffi (>= 1.15.0)
       logger
-    excon (1.12.0)
+    excon (1.13.0)
     facterdb (4.5.0)
       jgrep (~> 1.5, >= 1.5.4)
     faraday (2.15.1)
@@ -115,6 +115,7 @@ GEM
     fast_gettext (4.2.0)
       prime
       racc
+    ffi (1.17.4)
     ffi (1.17.4-aarch64-linux-gnu)
     ffi (1.17.4-aarch64-linux-musl)
     ffi (1.17.4-arm-linux-gnu)
@@ -143,7 +144,7 @@ GEM
       builder (>= 2.1.2)
       rexml (~> 3.0)
     hocon (1.4.0)
-    httpclient (2.10.0)
+    httpclient (2.11.0)
       mutex_m
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
@@ -174,7 +175,8 @@ GEM
       json-schema (~> 6.2)
       semantic_puppet (~> 1.0)
       spdx-licenses (~> 1.0)
-    minitar (1.2.0)
+    mini_portile2 (2.8.9)
+    minitar (1.2.1)
     minitest (6.1.0)
       drb (~> 2.0)
       prism (>= 1.5, < 3)
@@ -185,11 +187,14 @@ GEM
       uri (>= 0.11.1)
     net-protocol (0.4.0)
       timeout
-    net-scp (4.2.1)
+    net-scp (4.2.2)
       net-ssh (>= 2.6.5, < 9.0.0)
     net-ssh (7.3.10)
       logger
     net-telnet (0.2.0)
+    nokogiri (1.19.7)
+      mini_portile2 (~> 2.8.2)
+      racc (~> 1.4)
     nokogiri (1.19.7-aarch64-linux-gnu)
       racc (~> 1.4)
     nokogiri (1.19.7-aarch64-linux-musl)
@@ -254,6 +259,7 @@ GEM
     prime (0.1.4)
       forwardable
       singleton
+    prism (2.1.0)
     prism (2.1.0-aarch64-linux-gnu)
     prism (2.1.0-aarch64-linux-musl)
     prism (2.1.0-arm-linux-gnu)
@@ -444,7 +450,7 @@ GEM
       unicode-emoji (~> 4.3)
     unicode-emoji (4.3.0)
     uri (1.1.2)
-    voxpupuli-acceptance (4.4.0)
+    voxpupuli-acceptance (4.4.1)
       bcrypt_pbkdf (~> 1.1)
       beaker (>= 6.0, < 8)
       beaker-docker (>= 2.1, < 4)
@@ -543,13 +549,13 @@ CHECKSUMS
   async-pool (0.12.0) sha256=5580493dc024bd704dab2ed0bf1307100722e49cbb825c7965f8501194f58506
   base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
   bcrypt_pbkdf (1.1.2) sha256=c2414c23ce66869b3eb9f643d6a3374d8322dfb5078125c82792304c10b94cf6
-  beaker (7.8.4) sha256=d914e980a5b42b073ce5953689accfdc97b028d86e28b79ceee22e7eb983efad
+  beaker (7.9.0) sha256=3a13925b78ac434e824143ed43ac734160f4c7dfdb2ce993cefc8899f954d6c9
   beaker-docker (3.2.0) sha256=18491a8df3cd260cf259d4e9aa6542a6d9b6b1d0e204c3bb050a17b25a2a3cdd
   beaker-hiera (2.1.0) sha256=aed40aa000c9db147ab8e92f5784b3c2b328301ea860c7b22fafec2fb1baa1f6
   beaker-hostgenerator (3.8.1) sha256=01934dd54c7e5c8dde8b654986f7f4147c5795be7bbdbd5493cb635c134b129a
   beaker-rspec (9.1.0) sha256=80efe788ebcf257f96dbe580f6af44e08e077d6878742baa1414b68042ffee6b
   beaker-vagrant (2.1.0) sha256=89b4172376e9516a13db98e844af06f90fc02415159008b2f79561ac3fdc3d7e
-  beaker_puppet_helpers (3.3.1) sha256=b33272dd8fa6f7b851dba3c04467a521c7c9496ed6d964a7a6e47da63f6d3481
+  beaker_puppet_helpers (3.4.0) sha256=c8093e7b69eacc72d9a0d02cc88f57583102d1e99a79ac2392507642f638753f
   benchmark (0.5.0) sha256=465df122341aedcb81a2a24b4d3bd19b6c67c1530713fd533f3ff034e419236c
   bigdecimal (4.1.3) sha256=61ebe1e5e559bdc3cc6f2c0ee7f427321fc838f59611c294356eb04d6e21cf66
   builder (3.3.0) sha256=497918d2f9dca528fdca4b88d84e4ef4387256d984b8154e9d5d3fe5a9c8835f
@@ -565,13 +571,14 @@ CHECKSUMS
   ed25519 (1.4.0) sha256=16e97f5198689a154247169f3453ef4cfd3f7a47481fde0ae33206cdfdcac506
   erb (6.0.7) sha256=c5ca6dc25b0ef974a44dc8f59fe847577122483b1968a38dec305c60bf91ee92
   ethon (0.19.1) sha256=f309dec67cfdefaf96b3d1ee0ed4f186eac518f131340f607bb3df3b4e13ddc4
-  excon (1.12.0) sha256=ce2f4f12a44278479d132a94db544e42cb0683230a467ce80529b4ac805c579e
+  excon (1.13.0) sha256=2f0d99765043659672290d677a1c6fa389599c9e702dd325f44cd8baef7e68b7
   facterdb (4.5.0) sha256=6da79ad59b7647239252bfc5cd7d38db65343d41068ad10caedacf1a75d8d172
   faraday (2.15.1) sha256=8708154deda739c5e86cc42b74960e23e8491fce0eba9e11639a6a34b1ac288f
   faraday-http-cache (3.0.0) sha256=44e0b5441825b80aa59446fdb0ceb5a1cf83e9f58fc89752b336d87a991c7994
   faraday-net_http (3.5.0) sha256=2e7094c34e38754ee048cc3df47376f8657005d9375f8473bce1c3b526a22e36
   faraday-retry (2.4.0) sha256=7b79c48fb7e56526faf247b12d94a680071ff40c9fda7cf1ec1549439ad11ebe
   fast_gettext (4.2.0) sha256=5046f1e4a518904a77465769bf1a3fdeb71b2719d2ad10bdc24b0abaa75144c3
+  ffi (1.17.4) sha256=bcd1642e06f0d16fc9e09ac6d49c3a7298b9789bcb58127302f934e437d60acf
   ffi (1.17.4-aarch64-linux-gnu) sha256=b208f06f91ffd8f5e1193da3cae3d2ccfc27fc36fba577baf698d26d91c080df
   ffi (1.17.4-aarch64-linux-musl) sha256=9286b7a615f2676245283aef0a0a3b475ae3aae2bb5448baace630bb77b91f39
   ffi (1.17.4-arm-linux-gnu) sha256=d6dbddf7cb77bf955411af5f187a65b8cd378cb003c15c05697f5feee1cb1564
@@ -588,7 +595,7 @@ CHECKSUMS
   gssapi (1.3.1) sha256=c51cf30842ee39bd93ce7fc33e20405ff8a04cda9dec6092071b61258284aee1
   gyoku (1.4.0) sha256=389d887384c777f271cb9377bb642f20bbe0c633d1ef5af78569d4db53c1a2cd
   hocon (1.4.0) sha256=e71023ed7c56ae780ec34c0ce7789a233bcead08c045d50bc7b3af40f5afcd80
-  httpclient (2.10.0) sha256=8c10f65a5e618b9e1c37dc95fccec9e84953b74748257f65930c68c6f221a4ed
+  httpclient (2.11.0) sha256=9ebadb93fa2815f1916932546db49dc03e85902af04deb2c4a6ddf7bbd54ea89
   i18n (1.15.2) sha256=00f9eb62412fe593b2a65a97daa75300d37abb8f7202ec748e94b6d46a9dd1b5
   in-parallel (1.0.1) sha256=75a50b6f850d7669fb1fe9113ff4a1fe2dcbd68f36c5ddaa27322694c1352448
   inifile (3.0.0) sha256=b103eb3655ec93cc626cf2de00950e91f7e69b8398842968e17e1815cfacbfb0
@@ -605,15 +612,17 @@ CHECKSUMS
   locale (2.1.5) sha256=1c6803e8aa6bdb2c29e91945d095050601bf6d58474993575adf6f3b89b32ef4
   logger (1.7.0) sha256=196edec7cc44b66cfb40f9755ce11b392f21f7967696af15d274dde7edff0203
   metadata-json-lint (5.1.0) sha256=c11bd12d8b9acfcac87f60a57c210c51a59e7f61bd52bc1bb5e4211b246822d8
-  minitar (1.2.0) sha256=5a74297e61ca0b6d1a3d6eccc139ded4f5eacb5063e92a607f4c81e3d3cd937a
+  mini_portile2 (2.8.9) sha256=0cd7c7f824e010c072e33f68bc02d85a00aeb6fce05bb4819c03dfd3c140c289
+  minitar (1.2.1) sha256=296f1482fa5e12da3fc0230a261efbaf10c995d2e5c8ed7129507a864a8a55a9
   minitest (6.1.0) sha256=ff373595aa8888631e8a5463986a76b3845346ae6d7fa46e139c1633d418076e
   multi_json (1.21.2) sha256=245531eaf54bdba57aba515ff08b4503505c5e09911daa89c5a561e2f85bea8e
   mutex_m (0.3.0) sha256=cfcb04ac16b69c4813777022fdceda24e9f798e48092a2b817eb4c0a782b0751
   net-http (0.10.0) sha256=1a2ff6e37a05724973c43f2bf7bf105f59c36a4cd0a7e9b1c021a0a566987c27
   net-protocol (0.4.0) sha256=f9f90c8c6f64794a45160bf422177a336db12809de3beeeaa26b88fcd2e8c853
-  net-scp (4.2.1) sha256=5c9ff6743da37eef6746f248043d97d2bbf3910a4694ec8e372326ec588c2394
+  net-scp (4.2.2) sha256=af26fa536fb1fe5a3e77e0095d00685eca58fa49c28968f4fabc52fea21d35a2
   net-ssh (7.3.10) sha256=8b54591acc8f9dbb63cd906add66a816c302f950cf92137b14155e809abea472
   net-telnet (0.2.0) sha256=253007c0f8dc3fd66e569d53ebbce5ef6e94d6246ab9c04d73a7629b0eebd39a
+  nokogiri (1.19.7) sha256=abe94507c54cb18f872777b16bdca4aad32b1abdc4c52fe843f1c80fbdf992b8
   nokogiri (1.19.7-aarch64-linux-gnu) sha256=8f5e15d299602456406e1f03a9f3456cceb33a0722811e818d2ee2214eb4c84a
   nokogiri (1.19.7-aarch64-linux-musl) sha256=efe0c3602e6e54521bc21c681930ce5568e2d11203de17400710b2b3ca2e4cb4
   nokogiri (1.19.7-arm-linux-gnu) sha256=7fd1907125691aa89e838cc91161761c758b4e17bb32f0dd9b5515a82cc759af
@@ -635,6 +644,7 @@ CHECKSUMS
   pp (0.6.4) sha256=dfcb0fce700c41456265922884f9fe195d7fbb0674a3578e6c0f69588e82b570
   prettyprint (0.2.1) sha256=d555d57ea6d7cf001d4774b693546a6bd88bec1e778ddffb5c60b68ceec4b7d4
   prime (0.1.4) sha256=4d755ebf7c2994a6f3a3fee0d072063be3fff2d4042ebff6cd5eebd4747a225e
+  prism (2.1.0) sha256=1c0a7c6dea0e93183390fb123f007564dbe663198e2f86ad87204151147601f3
   prism (2.1.0-aarch64-linux-gnu) sha256=808dddc72def68e1a0463689414c97e0ba211938eddbab05387a4844aa2b3ec2
   prism (2.1.0-aarch64-linux-musl) sha256=dd1a0732620c1e575dabb07a297a62911fabd72f8e20ce850b522a866f877930
   prism (2.1.0-arm-linux-gnu) sha256=96b2426b9dbab05448c4add735619929042be3cd7e871ff186468121b62bcfa8
@@ -726,7 +736,7 @@ CHECKSUMS
   unicode-display_width (3.3.0) sha256=4b7aa66a4b11db50f6f7e98411215cd0dd10eaecb665d36eec5bcacb3fa0b613
   unicode-emoji (4.3.0) sha256=11c02fa73290378c066bb0562cd4c87d8e1b706fbbe0059ca12746a4244de8ce
   uri (1.1.2) sha256=89292e98eabbef6248b0a0ed5e7e398e152f83f17560023a6d94a7f492b169fb
-  voxpupuli-acceptance (4.4.0) sha256=f85cb0eaf931e5007396941ff4a5f90a9f1414bedf0bd721780da63d13bea9a9
+  voxpupuli-acceptance (4.4.1) sha256=d311f1cc78c1ed8b821715ed77d2f706e9c3d73142bd7b1bdacd3fc1a4939c68
   voxpupuli-puppet-lint-plugins (7.0.0) sha256=68d903c7b0bd3e27ef246cf0618762f68abeb8b8d700d77804a7546e5c6cfabd
   voxpupuli-release (5.5.0) sha256=31539067d9e726a73e3ddd6f3f3619c97aa75703c8fef6d934bed5ae3f422356
   voxpupuli-test (15.0.0) sha256=d900f21b01bd6ccef6705c4e285c5492977323f41f73c06b2204ba398dc6ea9e
