@@ -15,7 +15,7 @@ end
 
 group :development, :test, :system_tests do
   # OpenVox 9 calls JSON.parse(string, options), which json 3 no longer accepts
-  gem "json",                 "~> 2.21"
+  gem "json",                 "~> 3.2"
   gem "voxpupuli-test",       "~> 15.0", require: false
   gem "voxpupuli-acceptance", "~> 4.4",  require: false
   gem "voxpupuli-release",    "~> 5.5",  require: false
